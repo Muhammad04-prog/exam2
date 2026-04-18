@@ -1,0 +1,1 @@
+export const url = "https://696620a1f6de16bde44c4e0d.mockapi.io/users"
